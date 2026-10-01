@@ -28,7 +28,7 @@ WEBP, SVG; max. 8 MB. The type is detected from the content, not from the file n
 
 | Method | Path | Description |
 |--------|------|-------------|
-| GET | `/api/display?date=` | Everything the screen needs for one day (default: today): layout, texts, weather location, Wi-Fi and the visits with their employees |
+| GET | `/api/display?date=&layout=` | Everything the screen needs for one day (default: today): layout, texts, weather location, Wi-Fi and the visits with their employees. `layout` (ID or name) previews a layout other than the active one |
 | GET | `/api/weather` | Current weather and forecast (cached for 10 minutes) |
 | GET | `/api/wifi/qr.svg` | QR code of the guest Wi-Fi |
 | GET | `/api/i18n` | Configured language and available languages (texts: `/locales/<code>.json`) |

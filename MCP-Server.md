@@ -35,7 +35,7 @@ The admin area shows the exact command for your installation under *Settings →
 | Tool | Purpose |
 |------|---------|
 | `get_overview` | Visits today, tomorrow and in the next 30 days, all companies, the active layout |
-| `get_display` | What the screen shows on a given day |
+| `get_display` | What the screen shows on a given day, optionally with a layout other than the active one |
 | `list_companies`, `get_company`, `create_company`, `update_company`, `delete_company` | Companies |
 | `list_employees`, `create_employee`, `update_employee`, `delete_employee` | Employees (incl. pool picture and initials color) |
 | `list_avatars`, `add_avatar`, `delete_avatar` | Picture pool |

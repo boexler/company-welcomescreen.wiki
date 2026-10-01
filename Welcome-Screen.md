@@ -93,3 +93,8 @@ chromium --kiosk --noerrdialogs --disable-infobars --incognito http://<server>:3
 
 `/?date=2026-10-01` shows the screen for another day (also `today`, `tomorrow`, `DD.MM.YYYY`). A yellow badge at the top
 marks the preview. The admin area links to it for every visit ("Preview").
+
+## Preview of another layout
+
+`/?layout=Christmas` (name or ID) shows the screen with a layout that is not active – without changing what the other
+screens show. Both can be combined: `/?date=tomorrow&layout=Christmas`. See [[Layouts]].
