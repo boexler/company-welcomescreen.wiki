@@ -60,7 +60,7 @@ Whether the positions are shown is a global switch in the [[Settings]] (*Show em
 ### Emphasizing parts of the texts
 
 In the headline and the additional text, parts can be emphasized: `*text*` = highlighted (accent color), `**text**` =
-bold, `***text***` = both. In the screenshot above the additional text is `Project no. ***4711*** · Kick-off in
+bold, `***text***` = both, `~text~` = italic. In the screenshot above the additional text is `Project no. ***4711*** · Kick-off in
 conference room "Rhine"` – the project number appears bold and in the accent color. A live preview below the field shows
 the result while typing; the box *Emphasizing text* at the bottom of the form explains the notation. Details:
 [Emphasizing text](Settings#emphasizing-text).

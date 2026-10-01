@@ -41,8 +41,11 @@ company name in your brand color. Mark the part directly in the text field:
 | `*text*` | the text **highlighted** – by default in the accent color of the layout |
 | `**text**` | the text in **bold** |
 | `***text***` | the text **bold and highlighted** |
+| `~text~` | the text in *italic* |
 
-Example: `Bright***line*** Systems` shows "line" in bold and in the accent color.
+The marks can be combined in any order: `~***text***~` is bold, highlighted and italic.
+
+Example: `Bright***line*** ~Systems~` shows "line" in bold and in the accent color and "Systems" in italic.
 
 ![Emphasizing text with rendered examples and live preview](https://raw.githubusercontent.com/wiki/boexler/company-welcomescreen/images/admin-markup.webp)
 
@@ -54,7 +57,10 @@ Example: `Bright***line*** Systems` shows "line" in bold and in the accent color
   shown as entered.
 - **How the highlight looks** is part of the layout: the row *Highlighted text* under [[Layouts]] sets its font, size
   and color. Without a setting it uses the accent color, so it follows every layout change.
-- A literal asterisk is written as `\*` (e.g. `5\* hotel`).
+- A literal asterisk or tilde is written as `\*` or `\~` (e.g. `5\* hotel`). A single `~` as in "~5 minutes" stays as
+  it is.
+- The shipped fonts have no italic cut of their own; the browser slants them. Fonts installed on the display device
+  (e.g. *Segoe UI*) use their real italic.
 
 ## Weather
 

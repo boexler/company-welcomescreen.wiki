@@ -82,7 +82,7 @@ The response contains `photo_url` (own photo) and `image_url` (what the screen s
 | `employees?` | IDs or names **in screen order** |
 | `all_employees?` | `true` = all employees (then `employees` only sets the order); `false` + `employees` = only these; `false` without `employees` = no employees (company only). Default: `true` if `employees` is empty. |
 | `show_avatars?` | Show the pictures of the employees (default `false`) |
-| `headline?`, `message?` | Headline and additional text; parts can be emphasized with `*highlight*`, `**bold**`, `***both***` |
+| `headline?`, `message?` | Headline and additional text; parts can be emphasized with `*highlight*`, `**bold**`, `***both***`, `~italic~` |
 | `hosts?` | In-house contacts, list of up to 10 names; `[]` removes them |
 
 ### Layouts

@@ -34,7 +34,7 @@ Everything is maintained in a web-based **admin area**, via a **REST API** or �
 - **Weather** (Open-Meteo, no API key) and **guest Wi-Fi** with QR code.
 - **Layouts**: background image, own logo and its size, accent and text color, glass effect, spacing, and font, size
   and color of every text element. Twelve open-source fonts are shipped – no requests to external font services.
-- **Emphasized text**: parts of the free texts can be highlighted in the accent color and/or bold –
-  e.g. `Bright***line*** Systems`.
+- **Emphasized text**: parts of the free texts can be highlighted in the accent color, bold and/or italic –
+  e.g. `Bright***line*** ~Systems~`.
 - **Images by upload or URL** – everywhere an image can be uploaded, an image URL can be used instead.
 - **Multilingual** (English, German; more can be added), **SQLite** storage in a single file.
