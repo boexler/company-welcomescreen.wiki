@@ -24,12 +24,37 @@ does not need a token – the welcome screen itself works without signing in.
 
 | Setting | Description |
 |---------|-------------|
-| Your company name | Shown in the greeting when no visit is scheduled. |
+| Your company name | Shown in the greeting when no visit is scheduled. Parts can be emphasized, e.g. `Bright***line*** Systems` (see below). |
 | Greeting above the company name | Default headline of all visits (a visit can override it). Empty = "Welcome" in the selected language. |
 | Headline when no visit is scheduled | Empty = "Welcome" in the selected language. |
 | Text when no visit is scheduled | Optional text below it, e.g. *"Please take a seat – we will be right with you."* |
 | Return to "Home" after (seconds) | After this time without interaction the screen returns from *Weather* or *Wi-Fi* to *Home* (5–600 s, default 20). |
 | Show employee positions | Shows the positions below the names of the employees. |
+
+### Emphasizing text
+
+The free texts of the welcome screen can emphasize individual words or letters – for example to write a part of your
+company name in your brand color. Mark the part directly in the text field:
+
+| You type | The screen shows |
+|----------|------------------|
+| `*text*` | the text **highlighted** – by default in the accent color of the layout |
+| `**text**` | the text in **bold** |
+| `***text***` | the text **bold and highlighted** |
+
+Example: `Bright***line*** Systems` shows "line" in bold and in the accent color.
+
+![Emphasizing text with rendered examples and live preview](https://raw.githubusercontent.com/wiki/boexler/company-welcomescreen/images/admin-markup.webp)
+
+- The box at the top of the *Display* section shows the notation with rendered examples – in the highlight color of your
+  active layout.
+- As soon as a field contains an asterisk, a **live preview** appears below it and updates while you type.
+- **Where it works:** your company name, the greeting above the company name, headline and text when no visit is
+  scheduled, and the headline and additional text of a visit (see [[Visits]]). Company and employee names are always
+  shown as entered.
+- **How the highlight looks** is part of the layout: the row *Highlighted text* under [[Layouts]] sets its font, size
+  and color. Without a setting it uses the accent color, so it follows every layout change.
+- A literal asterisk is written as `\*` (e.g. `5\* hotel`).
 
 ## Weather
 

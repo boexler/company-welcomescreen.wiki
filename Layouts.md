@@ -56,6 +56,7 @@ individually. Empty fields keep the default.
 | Visit: employee name / position | Names and positions of the employees |
 | Visit: in-house contacts | The line "Your contacts: …" |
 | No visit: headline / own company name / text | The greeting without a visit |
+| Highlighted text (\*…\*) | Parts of free texts marked with `*text*` or `***text***` (see [Emphasizing text](Settings#emphasizing-text)). Default color: the accent color; the size is relative to the surrounding text |
 | "Weather" page / "Wi-Fi" page | The whole card; the size scales the whole card |
 | Navigation at the bottom | The navigation; the size scales the whole bar |
 

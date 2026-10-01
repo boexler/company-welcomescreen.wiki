@@ -82,7 +82,7 @@ The response contains `photo_url` (own photo) and `image_url` (what the screen s
 | `employees?` | IDs or names **in screen order** |
 | `all_employees?` | `true` = all employees (then `employees` only sets the order); `false` + `employees` = only these; `false` without `employees` = no employees (company only). Default: `true` if `employees` is empty. |
 | `show_avatars?` | Show the pictures of the employees (default `false`) |
-| `headline?`, `message?` | Headline and additional text |
+| `headline?`, `message?` | Headline and additional text; parts can be emphasized with `*highlight*`, `**bold**`, `***both***` |
 | `hosts?` | In-house contacts, list of up to 10 names; `[]` removes them |
 
 ### Layouts
@@ -98,8 +98,8 @@ The response contains `photo_url` (own photo) and `image_url` (what the screen s
 | POST | `/api/layouts/:ref/activate` | activates the layout |
 | DELETE | `/api/layouts/:ref` | not possible for the active layout |
 
-`typography` replaces all text settings of the layout. Keys are the text elements from `/api/layouts/typography`, each
-with optional `font`, `size` (25–400 %) and `color` (`#RRGGBB`):
+`typography` replaces all text settings of the layout. Keys are the text elements from `/api/layouts/typography`
+(incl. `highlight` for text marked with `*…*`), each with optional `font`, `size` (25–400 %) and `color` (`#RRGGBB`):
 
 ```json
 {

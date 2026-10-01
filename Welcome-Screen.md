@@ -43,7 +43,8 @@ A single visit fills the middle of the screen:
 ### No visit today
 
 Without a visit the screen shows a neutral greeting with your own company name and an optional text – both are set in
-the [[Settings]].
+the [[Settings]]. Parts of these texts can be emphasized – here "line" in the company name is bold and in the accent
+color (see [Emphasizing text](Settings#emphasizing-text)).
 
 ![Greeting without a visit](https://raw.githubusercontent.com/wiki/boexler/company-welcomescreen/images/display-idle.webp)
 

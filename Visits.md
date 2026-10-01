@@ -24,9 +24,9 @@ The buttons *Today's display* and *Preview tomorrow* at the top open the screen 
 | **Date** / **Until** | First and last day. *Until* stays empty for one-day visits. The buttons *Today*, *Tomorrow* and *Day after tomorrow* fill in the date. |
 | **Employees shown** | Which employees of the company are greeted (see below). |
 | **Show pictures of the employees** | Shows the pictures of the employees; off by default (see below). |
-| **Headline** | Text above the company name. Empty = the greeting from the [[Settings]] or "Welcome". |
+| **Headline** | Text above the company name. Empty = the greeting from the [[Settings]] or "Welcome". Parts can be emphasized (see below). |
 | **In-house contacts** | Up to 10 people of your company, shown as "Your contact(s): …". *+ Add contact* adds a field, *×* removes one. |
-| **Additional text** | Shown below the company name, e.g. *"Project no. 4711 · Kick-off in conference room Rhine"*. |
+| **Additional text** | Shown below the company name, e.g. *"Project no. 4711 · Kick-off in conference room Rhine"*. Parts can be emphasized (see below). |
 
 ### Employees shown
 
@@ -56,6 +56,14 @@ stays uniform. In the screenshot on the [[Welcome Screen]], *Northwind Engineeri
 *Solaris Energy* without.
 
 Whether the positions are shown is a global switch in the [[Settings]] (*Show employee positions*).
+
+### Emphasizing parts of the texts
+
+In the headline and the additional text, parts can be emphasized: `*text*` = highlighted (accent color), `**text**` =
+bold, `***text***` = both. In the screenshot above the additional text is `Project no. ***4711*** · Kick-off in
+conference room "Rhine"` – the project number appears bold and in the accent color. A live preview below the field shows
+the result while typing; the box *Emphasizing text* at the bottom of the form explains the notation. Details:
+[Emphasizing text](Settings#emphasizing-text).
 
 ## Multi-day visits
 

@@ -57,5 +57,6 @@ the language configured in the [[Settings]].
   Technician) and Emma Schulz (Sales Engineer)."*
 - *"Show the pictures for the Northwind visit and put Lea Hoffmann first."*
 - *"Change the guest Wi-Fi password to Maple-Harbor-4821."*
+- *"Write our company name as Brightline Systems with 'line' bold and highlighted."*
 - *"Make the company names 20 % larger and use Playfair Display for them."*
 - *"What does the welcome screen show tomorrow?"*
