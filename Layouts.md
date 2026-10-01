@@ -54,6 +54,7 @@ reception keep showing the active layout.
 | **Name** | Name of the layout; change it and save to rename the layout. |
 | **Template** | Page structure; currently *Centered glass card* (background image, logo top left, time top right). |
 | **Background image** | Landscape, ideally 1920×1080 or 3840×2160, max. 8 MB – upload or image URL. Without an image a colored gradient is used. |
+| **Background video** | Optional video that plays behind everything (see [Background video](#background-video)). Upload or video URL. |
 | **Logo top left** | Your own company logo – a light version with a transparent background works best on dark backgrounds. Upload or image URL. |
 | **Size of your own logo** | Size of the logo top left, 20–400 % of the default size. |
 | **Size of the visitors' logos** | Size of the visiting companies' logos in the visit tiles, 30–300 % of the default size. The logo is scaled together with its white card and never gets wider than the tile; small image files are enlarged as well (and may then look soft – SVG or large PNG logos stay sharp). |
@@ -66,6 +67,35 @@ reception keep showing the active layout.
 | **Fonts, sizes and colors of the texts** | Per text element, see below. |
 
 The gaps are given in pixels at Full HD and scale with the screen, so a layout looks the same on a 4K screen.
+
+## Background video
+
+Instead of a still image a layout can show a **video in the background** – for example a slow camera move through your
+production, or an abstract animation like in this demo:
+
+![Welcome screen with a background video](https://raw.githubusercontent.com/wiki/boexler/company-welcomescreen/images/display-video.webp)
+
+- **Adding a video:** under *Background video* either choose a file or paste the address of a video (*… or video
+  URL*). With a URL the server downloads the video once and stores it itself – the screen does not depend on the other
+  website afterwards. *Remove video* deletes it again. The small preview next to the field plays the video.
+- **Format:** MP4 (H.264) or WebM, up to 60 MB. The type is detected from the content. Full HD (1920×1080) with 5–10
+  seconds or more is a good choice; the sound is never played.
+- **Playback:** muted, in an endless loop, filling the screen. *Soften background* and the glass effect lie on top, as
+  with an image. At the end the video **cross-fades** into its beginning (about one second), so the loop has no hard
+  cut.
+- **The background image stays the fallback:** it is shown until the video plays and if the video cannot be played.
+  Choose an image that matches the video (e.g. a frame of it) – the contrast check for the text color uses the image.
+- **Per device:** a screen opened with `/?video=0` shows the image instead of the video, e.g. a weak device. On small
+  computers (Raspberry Pi and similar) a Full HD video under the glass effect can stutter – use `?video=0` there or set
+  *Blur* to 0.
+- Copying a layout copies its video; deleting a layout or replacing the video removes the old file.
+
+**Sample video:** the animation above was generated for this project and contains no third-party material. You can use
+it freely to try the feature – paste this address into *… or video URL*:
+
+```
+https://raw.githubusercontent.com/wiki/boexler/company-welcomescreen/media/sample-background.mp4
+```
 
 ## Text color and light backgrounds
 

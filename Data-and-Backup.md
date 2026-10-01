@@ -2,20 +2,28 @@
 
 ## Where the data lives
 
-Everything is stored in a single **SQLite** database: `data/welcomescreen.db` (with Docker: in `DATA_PATH` or the volume
-`welcomescreen-data`, see [[Installation]]). Images – logos, photos, background images, pool pictures – are stored in
-the same file. Next to it lies `.admin-token` if the token was generated.
+Everything lives in the **data folder** (`data/`; with Docker: `DATA_PATH` or the volume `welcomescreen-data`, see
+[[Installation]]):
+
+| Path | Content |
+|------|---------|
+| `welcomescreen.db` (+ `-wal`, `-shm`) | **SQLite** database with all companies, employees, visits, layouts and settings. Images – logos, photos, background images, pool pictures – are stored in the database as well. |
+| `media/` | Background videos of the layouts (they are too large for the database). The folder only exists once a video has been added. |
+| `.admin-token` | The admin token, if it was generated on the first start. |
 
 ## Backup
 
-Back up the data folder: `welcomescreen.db` plus `welcomescreen.db-wal` if present – ideally with the app stopped, or
-while it is running with
+Back up the **whole data folder**: the database (`welcomescreen.db` plus `welcomescreen.db-wal` if present) and the
+`media` folder. Ideally stop the app for the copy; while it is running, take the database with
 
 ```bash
 sqlite3 welcomescreen.db ".backup backup.db"
 ```
 
-To restore, stop the app, put the backup in place as `welcomescreen.db` and start it again.
+and copy `media/` as it is.
+
+To restore, stop the app, put the backup in place (`welcomescreen.db` and `media/`) and start it again. Without the
+`media` folder everything works except the background videos – the layouts then show their background image.
 
 ## Migrations
 

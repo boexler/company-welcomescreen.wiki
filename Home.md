@@ -36,5 +36,7 @@ Everything is maintained in a web-based **admin area**, via a **REST API** or �
   and color of every text element. Twelve open-source fonts are shipped – no requests to external font services.
 - **Emphasized text**: parts of the free texts can be highlighted in the accent color, bold and/or italic –
   e.g. `Bright***line*** ~Systems~`.
+- **Background video**: a layout can play a video behind everything – muted, in a loop with a soft cross-fade;
+  uploaded or imported from a URL.
 - **Images by upload or URL** – everywhere an image can be uploaded, an image URL can be used instead.
 - **Multilingual** (English, German; more can be added), **SQLite** storage in a single file.

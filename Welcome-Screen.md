@@ -87,6 +87,7 @@ chromium --kiosk --noerrdialogs --disable-infobars --incognito http://<server>:3
 - The mouse cursor is hidden after 3 seconds.
 - The data is refreshed every 30 seconds – new visits and layout changes appear without reloading.
 - After an update of the server the page reloads itself.
+- `/?video=0` shows the background image instead of a background video on this device (see [[Layouts]]).
 - A red bar at the bottom appears when the server cannot be reached; the last content stays visible.
 
 ## Preview of another day

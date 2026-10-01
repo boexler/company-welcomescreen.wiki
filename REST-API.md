@@ -22,6 +22,9 @@ Write endpoints with images accept
 Images given by URL are downloaded once by the server (timeout 15 s) and stored like an upload. Formats: PNG, JPEG, GIF,
 WEBP, SVG; max. 8 MB. The type is detected from the content, not from the file name.
 
+The **background video** of a layout works the same way: `background_video` as an http(s) URL (JSON) or as a file field
+/ `background_video_url` (multipart). Formats: MP4 (H.264) and WebM; max. 60 MB; download timeout 2 minutes.
+
 ## Endpoints
 
 ### Display, weather, Wi-Fi
@@ -34,6 +37,7 @@ WEBP, SVG; max. 8 MB. The type is detected from the content, not from the file n
 | GET | `/api/i18n` | Configured language and available languages (texts: `/locales/<code>.json`) |
 | GET | `/api/health` | Health check |
 | GET | `/api/images/:id` | Stored image |
+| GET | `/api/media/:name` | Stored background video (supports range requests) |
 
 ### Companies
 
@@ -93,10 +97,10 @@ The response contains `photo_url` (own photo) and `image_url` (what the screen s
 | GET | `/api/layouts/templates` | available templates |
 | GET | `/api/layouts/typography` | text elements and shipped fonts |
 | GET | `/api/layouts/:ref` | – |
-| POST | `/api/layouts` | `name`, `template?`, `background?`, `logo?`, `accent_color?`, `text_color?`, `blur?` (0–60), `dim?` (0–90),  `logo_size?` (own logo, 20–400 %), `company_logo_size?` (visitors' logos, 30–300 %), `tile_gap?`, `footer_gap?` (0–300 px at Full HD), `typography?`, `activate?` |
-| PATCH | `/api/layouts/:ref` | as above, plus `remove_background?`, `remove_logo?`; a new `name` renames the layout (also the active one) |
+| POST | `/api/layouts` | `name`, `template?`, `background?`, `background_video?`, `logo?`, `accent_color?`, `text_color?`, `blur?` (0–60), `dim?` (0–90),  `logo_size?` (own logo, 20–400 %), `company_logo_size?` (visitors' logos, 30–300 %), `tile_gap?`, `footer_gap?` (0–300 px at Full HD), `typography?`, `activate?` |
+| PATCH | `/api/layouts/:ref` | as above, plus `remove_background?`, `remove_background_video?`, `remove_logo?`; a new `name` renames the layout (also the active one) |
 | POST | `/api/layouts/:ref/activate` | activates the layout |
-| POST | `/api/layouts/:ref/copy` | duplicates the layout incl. its images; `name?` (default: "<name> (copy)"), `activate?` |
+| POST | `/api/layouts/:ref/copy` | duplicates the layout incl. its images and video; `name?` (default: "<name> (copy)"), `activate?` |
 | DELETE | `/api/layouts/:ref` | not possible for the active layout |
 
 `typography` replaces all text settings of the layout. Keys are the text elements from `/api/layouts/typography`

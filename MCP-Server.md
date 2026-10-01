@@ -45,7 +45,8 @@ The admin area shows the exact command for your installation under *Settings →
 
 Companies, employees, layouts and pool pictures can be referenced by ID **or** exact name. Dates are accepted as
 `YYYY-MM-DD`, `DD.MM.YYYY`, `today` / `tomorrow` or `heute` / `morgen` / `übermorgen`. Images (logo, photo, background)
-can be passed as an **http(s) URL** (the server downloads the image), SVG markup, data URL or Base64. Error messages use
+can be passed as an **http(s) URL** (the server downloads the image), SVG markup, data URL or Base64; a background video
+is passed as an http(s) URL. Error messages use
 the language configured in the [[Settings]].
 
 ## Example prompts
@@ -60,4 +61,5 @@ the language configured in the [[Settings]].
 - *"Write our company name as Brightline Systems with 'line' bold and highlighted."*
 - *"Make the company names 20 % larger and use Playfair Display for them."*
 - *"Copy the layout Default as Christmas and activate it."*
+- *"Use the video at https://example.com/factory.mp4 as the background of the layout Default."*
 - *"What does the welcome screen show tomorrow?"*
