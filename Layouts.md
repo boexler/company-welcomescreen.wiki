@@ -7,13 +7,21 @@ managed in the admin area under **Layout**.
 ![Layout settings with live preview](https://raw.githubusercontent.com/wiki/boexler/company-welcomescreen/images/admin-layout.webp)
 
 The right side shows a live preview of the active layout (*Reload* after saving) and the list of all layouts. *New
-layout* creates another one; a layout that is not active can be activated or deleted.
+layout* creates another one with default settings; a layout that is not active can be activated or deleted.
+
+## Copying and renaming
+
+- **Copy layout** (next to *Save*) duplicates the layout with all its settings, the background image and the logo. The
+  copy is called "*name* (copy)", is not active and opens right away, so you can rename and adjust it. It is the
+  saved state that is copied – save changes in the form first. The copy has its own images: deleting it later does not
+  affect the original.
+- **Renaming:** change the *Name* at the top of the form and save. This also works for the active layout.
 
 ## Options
 
 | Option | Description |
 |--------|-------------|
-| **Name** | Name of the layout. |
+| **Name** | Name of the layout; change it and save to rename the layout. |
 | **Template** | Page structure; currently *Centered glass card* (background image, logo top left, time top right). |
 | **Background image** | Landscape, ideally 1920×1080 or 3840×2160, max. 8 MB – upload or image URL. Without an image a colored gradient is used. |
 | **Logo top left** | Your own company logo – a light version with a transparent background works best on dark backgrounds. Upload or image URL. |
@@ -75,7 +83,7 @@ under the navigation.
 
 ## Seasonal layouts
 
-1. Create a new layout (e.g. *Christmas*) under *All layouts*.
-2. Choose a background image, colors and fonts and save.
+1. Open your regular layout and click *Copy layout* – the copy starts with your logo, colors and fonts.
+2. Rename the copy (e.g. *Christmas*), choose a background image, adjust colors and fonts and save.
 3. Click *Activate* – all screens switch within 30 seconds.
 4. Afterwards activate the previous layout again. The active layout cannot be deleted.

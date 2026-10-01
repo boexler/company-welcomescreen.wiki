@@ -40,7 +40,7 @@ The admin area shows the exact command for your installation under *Settings →
 | `list_employees`, `create_employee`, `update_employee`, `delete_employee` | Employees (incl. pool picture and initials color) |
 | `list_avatars`, `add_avatar`, `delete_avatar` | Picture pool |
 | `list_visits`, `schedule_visit`, `update_visit`, `cancel_visit` | Visits (employees and their order, pictures, texts, contacts) |
-| `list_layouts`, `update_layout`, `activate_layout` | Layouts (incl. size of the own and the visitors' logos, spacing, fonts/sizes/colors) |
+| `list_layouts`, `update_layout`, `copy_layout`, `activate_layout` | Layouts (incl. size of the own and the visitors' logos, spacing, fonts/sizes/colors) |
 | `get_settings`, `update_settings` | Language, texts, timings, weather location, guest Wi-Fi |
 
 Companies, employees, layouts and pool pictures can be referenced by ID **or** exact name. Dates are accepted as
@@ -59,4 +59,5 @@ the language configured in the [[Settings]].
 - *"Change the guest Wi-Fi password to Maple-Harbor-4821."*
 - *"Write our company name as Brightline Systems with 'line' bold and highlighted."*
 - *"Make the company names 20 % larger and use Playfair Display for them."*
+- *"Copy the layout Default as Christmas and activate it."*
 - *"What does the welcome screen show tomorrow?"*
