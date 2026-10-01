@@ -30,7 +30,7 @@ the same height. The tiles are sorted by the first day of the visit, then alphab
 | 2 – 4 | all in one row | 1 column (2 visits), 2 columns (3 or more) |
 | 5 or more | two rows | 2 columns |
 
-The gap between the tiles is set in the [[Layouts]].
+The gap between the tiles and the size of the company logos are set in the [[Layouts]].
 
 **Nothing is ever hidden under the navigation:** if the content does not fit between header and navigation (many
 employees, long texts, large fonts), it is zoomed out until it fits – the tiles then get wider again and the text

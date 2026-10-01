@@ -93,7 +93,7 @@ The response contains `photo_url` (own photo) and `image_url` (what the screen s
 | GET | `/api/layouts/templates` | available templates |
 | GET | `/api/layouts/typography` | text elements and shipped fonts |
 | GET | `/api/layouts/:ref` | – |
-| POST | `/api/layouts` | `name`, `template?`, `background?`, `logo?`, `accent_color?`, `text_color?`, `blur?` (0–60), `dim?` (0–90), `logo_size?` (20–400 %), `tile_gap?`, `footer_gap?` (0–300 px at Full HD), `typography?`, `activate?` |
+| POST | `/api/layouts` | `name`, `template?`, `background?`, `logo?`, `accent_color?`, `text_color?`, `blur?` (0–60), `dim?` (0–90),  `logo_size?` (own logo, 20–400 %), `company_logo_size?` (visitors' logos, 30–300 %), `tile_gap?`, `footer_gap?` (0–300 px at Full HD), `typography?`, `activate?` |
 | PATCH | `/api/layouts/:ref` | as above, plus `remove_background?`, `remove_logo?` |
 | POST | `/api/layouts/:ref/activate` | activates the layout |
 | DELETE | `/api/layouts/:ref` | not possible for the active layout |

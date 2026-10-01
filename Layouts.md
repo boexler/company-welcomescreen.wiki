@@ -17,7 +17,8 @@ layout* creates another one; a layout that is not active can be activated or del
 | **Template** | Page structure; currently *Centered glass card* (background image, logo top left, time top right). |
 | **Background image** | Landscape, ideally 1920×1080 or 3840×2160, max. 8 MB – upload or image URL. Without an image a colored gradient is used. |
 | **Logo top left** | Your own company logo – a light version with a transparent background works best on dark backgrounds. Upload or image URL. |
-| **Logo size** | 20–400 % of the default size. |
+| **Size of your own logo** | Size of the logo top left, 20–400 % of the default size. |
+| **Size of the visitors' logos** | Size of the visiting companies' logos in the visit tiles, 30–300 % of the default size. The logo is scaled together with its white card and never gets wider than the tile; small image files are enlarged as well (and may then look soft – SVG or large PNG logos stay sharp). |
 | **Gap between visits** | Space between the visit tiles. |
 | **Gap to the navigation at the bottom** | Space between the content and the navigation. |
 | **Accent color** | Headline, lines, active navigation, borders of the pictures. It is automatically adjusted slightly if needed so the headline stays readable. |
